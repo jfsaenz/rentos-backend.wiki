@@ -1,9 +1,3 @@
-
----
-
-# Página 4 — `Historias-de-Usuario`
-
-```md
 # Historias de Usuario
 
 El proyecto cuenta con 12 historias de usuario principales, distribuidas de forma equitativa entre los 4 integrantes del equipo. Cada integrante asumió 3 funcionalidades, cumpliendo con el alcance requerido de `3 × N`.
