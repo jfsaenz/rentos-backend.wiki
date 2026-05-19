@@ -1,5 +1,8 @@
 # RentOS - Proyecto Ciclo 2
 
+
+## Repo FrontEnd: https://github.com/Miguelv26/rentos.git
+
 RentOS es una plataforma SaaS para la gestión integral de agencias de alquiler de vehículos. El sistema permite administrar flota, clientes, reservas, tarifas dinámicas, calendario operativo, reportes, mantenimiento, notificaciones, clientes, multi-tenancy e inteligencia artificial desde una interfaz web moderna, responsive y orientada a la operación real de una agencia.
 
 Durante el Ciclo 2, el proyecto consolidó la integración entre frontend y backend, incorporando una arquitectura full-stack basada en Next.js, React, TypeScript, NestJS, TypeORM, PostgreSQL, Swagger, Docker, JWT, DTOs, pruebas unitarias y colección de Postman.
