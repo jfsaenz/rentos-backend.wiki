@@ -1,8 +1,7 @@
----
+
 
 # Página 2 — `Visión-General-y-Alcance`
 
-```md
 # Visión General y Alcance
 
 RentOS nace como una solución SaaS para digitalizar y optimizar la operación de agencias de alquiler de vehículos. La plataforma centraliza procesos que normalmente se manejan de forma manual o fragmentada, como la administración de flota, gestión de clientes, reservas, disponibilidad, tarifas, reportes, mantenimientos y seguimiento operativo.
